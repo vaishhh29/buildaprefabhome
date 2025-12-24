@@ -1,0 +1,702 @@
+/* ===== 3 & 4 BHK DESIGNS SECTION ===== */
+/* ================= HERO SECTION ================= */
+
+.bhk34-hero-section {
+  position: relative;
+  width: 100%;
+  height: 520px;
+  overflow: hidden;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.bhk34-hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Overlay Content */
+.bhk34-hero-content {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Breadcrumb */
+.bhk34-breadcrumb {
+  font-size: 13px;
+  color: #ffffff;
+  opacity: 0.9;
+  margin-bottom: 22px;
+}
+
+/* Hero Title */
+.bhk34-hero-title {
+  font-size: 48px;
+  font-weight: 600;
+  color: #ffffff;
+  line-height: 1.2;
+  margin: 0;
+}
+
+/* ================= CONTENT SECTION ================= */
+
+.bhk34-content-section {
+  width: 100%;
+  background: #ffffff;
+  padding: 60px 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.bhk34-content-wrapper {
+  max-width: 900px;
+  margin: 0 auto;
+  color: #444444;
+}
+
+/* Paragraphs */
+.bhk34-paragraph {
+  font-size: 14.5px;
+  line-height: 1.75;
+  margin-bottom: 18px;
+}
+
+/* Main List */
+.bhk34-list {
+  margin-top: 18px;
+  margin-bottom: 8px;
+  padding-left: 18px;
+  font-size: 14.5px;
+}
+
+.bhk34-list li {
+  margin-bottom: 6px;
+}
+
+/* Sub List */
+.bhk34-sublist {
+  padding-left: 34px;
+  margin-bottom: 18px;
+  font-size: 14.5px;
+}
+
+.bhk34-sublist li {
+  margin-bottom: 6px;
+}
+
+/* Bottom CTA text */
+.bhk34-content-wrapper p:last-child {
+  margin-top: 16px;
+  font-size: 14.5px;
+  color: #333;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 1024px) {
+  .bhk34-hero-title {
+    font-size: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .bhk34-hero-section {
+    height: 420px;
+  }
+
+  .bhk34-hero-title {
+    font-size: 32px;
+  }
+
+  .bhk34-breadcrumb {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .bhk34-hero-section {
+    height: 360px;
+  }
+
+  .bhk34-hero-title {
+    font-size: 26px;
+    line-height: 1.25;
+  }
+
+  .bhk34-content-section {
+    padding: 40px 16px;
+  }
+
+  .bhk34-paragraph,
+  .bhk34-list,
+  .bhk34-sublist {
+    font-size: 14px;
+  }
+}
+
+.bhk34-designs {
+  width: 100%;
+  background: #ffffff;
+  padding: 0 0 60px 0;
+  box-sizing: border-box;
+}
+
+/* Header */
+.bhk34-header {
+  background: #000;
+  color: #fff;
+  text-align: center;
+  font-size: 32px;
+  font-weight: 400;
+  padding: 22px 0;
+  letter-spacing: 0.5px;
+}
+
+/* Cards Row */
+.bhk34-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  padding: 14px;
+  box-sizing: border-box;
+}.bhk34-row1{
+      display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  padding: 14px;
+  margin-top: -50px;
+  box-sizing: border-box;
+}
+
+/* Card */
+.bhk34-card {
+  background: #f2f2f2;
+  text-decoration: none;
+  color: #000;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover */
+.bhk34-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Image Wrapper */
+.bhk34-img-wrap {
+  width: 100%;
+  height: 360px;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Images */
+.bhk34-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Dark middle image overlay */
+.bhk34-dark .bhk34-img-wrap::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+/* Card Info */
+.bhk34-info {
+  padding: 14px 16px 18px;
+  text-align: center;
+  background: #f2f2f2;
+}
+
+/* Title */
+.bhk34-info h4 {
+  font-size: 15px;
+  font-weight: 500;
+  margin: 0 0 6px 0;
+  line-height: 1.4;
+}
+
+/* Price */
+.bhk34-info span {
+  font-size: 13px;
+  color: #666;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 1024px) {
+  .bhk34-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .bhk34-row {
+    grid-template-columns: 1fr;
+  }
+
+  .bhk34-header {
+    font-size: 24px;
+  }
+
+  .bhk34-img-wrap {
+    height: 260px;
+  }
+}
+/* ============================= */
+/* COST INFORMATION SECTION */
+/* ============================= */
+
+.cost-info-section {
+  width: 100%;
+  background-color: #ffffff;
+  padding-top: 40px;
+  margin-top: -80px;
+  padding-right: 20px;
+  padding-bottom: 60px;
+  padding-left: 20px;
+}
+
+/* Wrapper to center content */
+.cost-info-wrapper {
+  max-width: 880px;
+  margin-left: auto;
+  margin-right: auto;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #555555;
+}
+
+/* Section headings */
+.cost-info-title {
+  font-size: 20px;
+  font-weight: 400;
+  color: #000000;
+
+  margin-top: 30px;
+  margin-bottom: 14px;
+
+  
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+/* Paragraph styling */
+.cost-info-wrapper p {
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+/* Subheadings like "Included" / "Excluded" */
+.cost-subtitle {
+  font-size: 14px;
+  font-weight: 600;
+  color: #555555;
+
+  margin-top: 12px;
+  margin-bottom: 6px;
+}
+
+/* Unordered list styling */
+.cost-info-wrapper ul {
+  margin-top: 6px;
+  margin-bottom: 14px;
+  margin-left: 18px;
+
+  padding: 0;
+}
+
+/* List items */
+.cost-info-wrapper ul li {
+  margin-bottom: 6px;
+}
+
+/* Bottom note text */
+.cost-note {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #666666;
+}
+.info-section {
+  max-width: 900px;
+  margin: 0 auto;
+  margin-top: -70px;
+  padding: 40px 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333;
+}
+
+/* HEADINGS — ONE LINE ONLY */
+.section-heading {
+  font-size: 20px;
+  font-weight: 400;
+  color: #000;
+
+  display: inline-block;
+  padding-bottom: 6px;
+  margin: 30px 0 14px;
+
+  border-bottom: 1px solid #000; /* ✅ single underline */
+  text-decoration: none;         /* ❌ prevents double line */
+}
+
+/* LISTS */
+.info-list {
+  padding-left: 18px;
+  margin-bottom: 10px;
+}
+
+.info-list li {
+  font-size: 14.5px;
+  line-height: 1.7;
+  margin-bottom: 6px;
+}
+
+/* PARAGRAPHS */
+.info-text {
+  font-size: 14.5px;
+  line-height: 1.7;
+  margin: 10px 0 20px;
+  color: #444;
+}
+
+.contact-section {
+  width: 100%;
+  background: #fff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* BLACK HEADER */
+.contact-header {
+  background: #000;
+  padding: 30px 0;
+  text-align: center;
+}
+
+.contact-header h2 {
+  color: #fff;
+  font-size: 26px;
+  font-weight: 400;
+  text-transform: lowercase;
+  margin: 0;
+}
+
+/* FORM WRAPPER */
+.contact-form {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+/* ROWS */
+.contact-row {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 25px;
+}
+
+/* FIELDS */
+.contact-field {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-field label {
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #000;
+}
+
+.contact-field input,
+.contact-field textarea {
+  border: 2px solid #000;
+  padding: 12px 14px;
+  font-size: 14px;
+  outline: none;
+}
+
+.contact-field textarea {
+  min-height: 120px;
+  resize: none;
+}
+
+/* FULL WIDTH */
+.full-width {
+  width: 100%;
+  margin-bottom: 25px;
+}
+
+/* SUBMIT BUTTON */
+.contact-submit {
+  display: block;
+  margin: 30px auto 0;
+  background: #000;
+  color: #fff;
+  border: none;
+  padding: 14px 70px;
+  font-size: 15px;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+.contact-submit:hover {
+  opacity: 0.9;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .contact-row {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+.contact-info-section {
+  max-width: 900px;
+  margin: 0 auto;
+  margin-top: -100px;
+  padding: 60px 20px;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333;
+}
+
+/* TOP LINK */
+.contact-main-link {
+  font-size: 22px;
+  color: #333;
+  text-decoration: underline;
+  font-weight: 400;
+}
+
+.contact-subtext {
+  margin-top: 20px;
+  font-size: 15px;
+  color: #666;
+}
+
+/* CONTACT LINE */
+.contact-line {
+  margin-top: 25px;
+  font-size: 15px;
+}
+
+.contact-line a {
+  color: #333;
+  text-decoration: underline;
+}
+
+/* B2B BLOCK */
+.contact-b2b {
+  margin-top: 35px;
+}
+
+.contact-b2b-title {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.contact-b2b p {
+  font-size: 15px;
+  margin: 6px 0;
+}
+
+.contact-b2b a {
+  color: #333;
+  text-decoration: underline;
+}
+
+/* ADDRESS */
+.contact-address {
+  margin-top: 35px;
+}
+
+.contact-address-title {
+  display: inline-block;
+  font-size: 15px;
+  font-weight: 600;
+  color: #333;
+  text-decoration: underline;
+  margin-bottom: 6px;
+}
+
+.contact-address p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* SOCIAL ICONS */
+.contact-socials {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.social {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 16px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.social.insta {
+  background: #e1306c;
+}
+
+.social.fb {
+  background: #1877f2;
+}
+
+.social.linkedin {
+  background: #0a66c2;
+}
+
+.social.youtube {
+  background: #ff0000;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .contact-main-link {
+    font-size: 18px;
+  }
+
+  .contact-info-section {
+    padding: 40px 15px;
+  }
+}
+.faq-section {
+  width: 100%;
+  background: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* BLACK HEADER */
+.faq-header {
+  background: #000;
+  padding: 35px 20px;
+  text-align: center;
+}
+
+.faq-header h2 {
+  color: #fff;
+  font-size: 32px;
+  font-weight: 500;
+  margin: 0;
+}
+
+/* CONTENT AREA */
+.faq-content {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* FAQ ITEM */
+.faq-item h4 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #555;
+  margin-bottom: 12px;
+}
+
+.faq-item p {
+  font-size: 15px;
+  color: #666;
+  line-height: 1.6;
+  margin: 0 0 20px 0;
+}
+
+/* DIVIDER LINE */
+.faq-content hr {
+  border: none;
+  border-top: 1px solid #8a8a8a;
+  margin: 25px 0;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .faq-header h2 {
+    font-size: 24px;
+  }
+
+  .faq-item h4 {
+    font-size: 16px;
+  }
+
+  .faq-item p {
+    font-size: 14px;
+  }
+}
+.faq-section {
+  width: 100%;
+  margin-top: -60px;
+  background-color: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.faq-content {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.faq-item {
+  padding-top: 10px;
+}
+
+.faq-item h4 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 12px;
+}
+
+.faq-item p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #666;
+  margin: 0 0 20px 0;
+}
+
+/* Divider line */
+.faq-content hr {
+  border: none;
+  border-top: 1px solid #8a8a8a;
+  margin: 25px 0;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .faq-item h4 {
+    font-size: 16px;
+  }
+
+  .faq-item p {
+    font-size: 14px;
+  }
+}
+

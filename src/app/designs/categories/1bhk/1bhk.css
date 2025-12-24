@@ -1,0 +1,1012 @@
+/* ===== HERO SECTION ===== */
+.hero-section {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Image */
+.hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/* Text Content */
+.hero-content {
+  position: absolute;
+  top: 50%;
+  left: 80px;
+  transform: translateY(-50%);
+  color: #ffffff;
+  max-width: 800px;
+}
+
+/* Breadcrumb */
+.hero-breadcrumb {
+  font-size: 14px;
+  margin-bottom: 18px;
+  letter-spacing: 0.5px;
+  opacity: 0.9;
+}
+
+/* Main Title */
+.hero-title {
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1.15;
+  margin: 0;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+  .hero-title {
+    font-size: 48px;
+  }
+
+  .hero-content {
+    left: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    height: 80vh;
+  }
+
+  .hero-title {
+    font-size: 36px;
+  }
+
+  .hero-content {
+    left: 20px;
+    right: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 28px;
+  }
+
+  .hero-breadcrumb {
+    font-size: 12px;
+  }
+}
+.bhk-content-section {
+  width: 100%;
+  padding: 80px 20px;
+  background: #ffffff;
+}
+.bhk-designs-header{
+    background-color: #000;
+}
+
+.bhk-content-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.bhk-content-container p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #555555;
+  margin-bottom: 24px;
+  text-align: left;
+}
+.bhk-price-section {
+  width: 100%;
+  padding: 40px 20px 80px;
+  background: #ffffff;
+}
+
+.bhk-price-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.bhk-price-list {
+  list-style: disc;
+  padding-left: 20px;
+  color: #555;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.bhk-model-list {
+  list-style: circle;
+  padding-left: 24px;
+  margin-top: 10px;
+}
+
+.bhk-model-list li {
+  margin-bottom: 6px;
+}
+
+.bhk-model-list a {
+  color: #555;
+  text-decoration: underline;
+}
+
+.bhk-model-list a:hover {
+  color: #000;
+}
+
+.bhk-explore {
+  margin-top: 30px;
+  font-size: 16px;
+  color: #555;
+}
+
+.bhk-explore a {
+  color: #555;
+  text-decoration: underline;
+  font-weight: 500;
+}
+/* ===== OUTER SECTION ===== */
+.bhk-designs {
+  width: 100%;
+  background: #000;
+}
+
+/* ===== BLACK HEADER BAR ===== */
+.bhk-designs-header {
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 26px;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+}
+
+/* ===== IMAGE ROW ===== */
+.bhk-designs-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;                /* thin white separators like image */
+  padding: 6px;
+  background: #ffffff;    /* creates white lines between cards */
+}
+
+/* ===== CARD ===== */
+.bhk-card {
+  background: #eaeaea;
+}
+
+/* ===== IMAGE ===== */
+.bhk-card img {
+  width: 100%;
+  height: 420px;           /* matches visual height */
+  object-fit: cover;
+  display: block;
+}
+
+/* ===== CAPTION STRIP ===== */
+.bhk-card-info {
+  background: #eaeaea;
+  text-align: center;
+  padding: 14px 10px 18px;
+}
+
+/* ===== TITLE ===== */
+.bhk-card-info h4 {
+  font-size: 15px;
+  font-weight: 500;
+  color: #111;
+  margin: 0 0 6px;
+}
+
+/* ===== PRICE ===== */
+.bhk-card-info span {
+  font-size: 13px;
+  color: #666;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+  .bhk-designs-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .bhk-card img {
+    height: 360px;
+  }
+}
+
+@media (max-width: 640px) {
+  .bhk-designs-row {
+    grid-template-columns: 1fr;
+  }
+
+  .bhk-card img {
+    height: 300px;
+  }
+}
+/* ===== SECTION ===== */
+.bhk-designs {
+  width: 100%;
+  background: #000;
+}
+
+/* ===== GRID WITH WHITE SEPARATORS ===== */
+.bhk-designs-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  padding: 6px;
+  background: #ffffff;
+}
+
+/* ===== CARD ===== */
+.bhk-card {
+  background: #eaeaea;
+  overflow: hidden;
+}
+
+/* ===== IMAGE ===== */
+.bhk-card img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  display: block;
+}
+
+/* ===== DARK FIRST IMAGE ===== */
+.bhk-card.dark img {
+  filter: brightness(55%) contrast(105%);
+}
+
+/* ===== CAPTION STRIP ===== */
+.bhk-card-info {
+  background: #eaeaea;
+  text-align: center;
+  padding: 14px 10px 18px;
+}
+
+/* ===== TITLE ===== */
+.bhk-card-info h4 {
+  font-size: 15px;
+  font-weight: 500;
+  color: #111;
+  margin: 0 0 6px;
+}
+
+/* ===== PRICE ===== */
+.bhk-card-info span {
+  font-size: 13px;
+  color: #666;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+  .bhk-designs-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .bhk-card img {
+    height: 360px;
+  }
+}
+
+@media (max-width: 640px) {
+  .bhk-designs-row {
+    grid-template-columns: 1fr;
+  }
+
+  .bhk-card img {
+    height: 300px;
+  }
+}
+/* ===== SECTION ===== */
+.bhk-designs {
+  width: 100%;
+  background: #ffffff;
+}
+
+/* ===== GRID WITH WHITE SEPARATORS ===== */
+.bhk-designs-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  padding: 6px;
+  background: #ffffff;
+}
+
+/* ===== CARD ===== */
+.bhk-card {
+  background: #eaeaea;
+  overflow: hidden;
+}
+
+/* ===== IMAGE ===== */
+.bhk-card img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  display: block;
+}
+
+/* ===== CAPTION STRIP ===== */
+.bhk-card-info {
+  background: #eaeaea;
+  text-align: center;
+  padding: 14px 12px 18px;
+}
+
+/* ===== TITLE ===== */
+.bhk-card-info h4 {
+  font-size: 15px;
+  font-weight: 500;
+  color: #111;
+  margin: 0 0 6px;
+}
+
+/* ===== PRICE ===== */
+.bhk-card-info span {
+  font-size: 13px;
+  color: #666;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+  .bhk-designs-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .bhk-card img {
+    height: 340px;
+  }
+}
+
+@media (max-width: 640px) {
+  .bhk-designs-row {
+    grid-template-columns: 1fr;
+  }
+
+  .bhk-card img {
+    height: 280px;
+  }
+}
+.bhk-card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.bhk-card {
+  cursor: pointer;
+}
+.bhk-info-section {
+  width: 100%;
+  background: #ffffff;
+  padding: 80px 20px;
+}
+
+.bhk-info-container {
+  max-width: 900px;
+  margin: 0 auto;
+  color: #555;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* Titles */
+.bhk-info-title {
+  font-size: 26px;
+  font-weight: 500;
+  color: #111;
+  margin: 0 0 20px;
+}
+
+/* Numbered list */
+.bhk-number-list {
+  padding-left: 20px;
+  margin-bottom: 40px;
+}
+
+.bhk-number-list li {
+  margin-bottom: 12px;
+}
+
+/* Sub headings */
+.bhk-subtitle {
+  font-weight: 500;
+  margin: 20px 0 10px;
+  color: #444;
+}
+
+/* Bullet lists */
+.bhk-bullet-list {
+  padding-left: 20px;
+  margin-bottom: 20px;
+}
+
+.bhk-bullet-list li {
+  margin-bottom: 6px;
+}
+
+/* Note */
+.bhk-note {
+  margin-top: 16px;
+  font-size: 14px;
+  color: #666;
+}
+/* ===== SECTION WRAPPER ===== */
+.timeline-section {
+  width: 100%;
+  background: #ffffff;
+  padding: 60px 20px;   /* FIXED vertical spacing */
+}
+
+/* ===== CONTENT WIDTH ===== */
+.timeline-container {
+  max-width: 900px;
+  margin: 0 auto;
+  margin-top: -100px;
+  color: #555;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* ===== HEADINGS ===== */
+.timeline-title {
+  font-size: 26px;
+  font-weight: 500;
+  color: #111;
+  margin: 0 0 16px;     /* CRITICAL FIX */
+  line-height: 1.3;
+}
+
+/* Add controlled spacing ONLY when heading follows text */
+.timeline-text + .timeline-title,
+.timeline-list + .timeline-title {
+  margin-top: 36px;
+}
+
+/* ===== BULLET LIST ===== */
+.timeline-list {
+  padding-left: 20px;
+  margin: 0 0 20px;
+}
+
+.timeline-list li {
+  margin-bottom: 6px;
+}
+
+/* ===== PARAGRAPH ===== */
+.timeline-text {
+  margin: 0 0 32px;
+  color: #555;
+}
+
+/* ===== LINKS ===== */
+.timeline-container a {
+  color: #555;
+  text-decoration: underline;
+}
+
+.timeline-container a:hover {
+  color: #000;
+}
+
+/* ===== SECTION ===== */
+.contact-section {
+  width: 100%;
+  background: #ffffff;
+  padding-bottom: 80px;
+}
+
+/* ===== BLACK HEADER ===== */
+.contact-header {
+  background: #000;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-header h2 {
+  color: #fff;
+  font-size: 32px;
+  font-weight: 400;
+  text-transform: lowercase;
+  margin: 0;
+}
+
+/* ===== FORM ===== */
+.contact-form {
+  max-width: 1100px;
+  margin: 40px auto 0;
+  padding: 0 20px;
+}
+
+/* ===== ROWS ===== */
+.contact-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+/* ===== FIELD ===== */
+.contact-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-field label {
+  font-size: 14px;
+  color: #000;
+  margin-bottom: 6px;
+}
+
+/* ===== INPUTS ===== */
+.contact-field input,
+.contact-field textarea {
+  height: 46px;
+  border: 2px solid #000;
+  padding: 0 12px;
+  font-size: 14px;
+  outline: none;
+}
+
+.contact-field textarea {
+  height: 120px;
+  padding: 10px 12px;
+  resize: none;
+}
+
+/* ===== FULL WIDTH ===== */
+.full-width {
+  width: 100%;
+  margin-bottom: 18px;
+}
+
+/* ===== SUBMIT BUTTON ===== */
+.contact-submit {
+  display: block;
+  margin: 30px auto 0;
+  width: 300px;
+  height: 48px;
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+/* ===== HOVER ===== */
+.contact-submit:hover {
+  opacity: 0.9;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .contact-row {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-header h2 {
+    font-size: 26px;
+  }
+
+  .contact-submit {
+    width: 100%;
+  }
+}
+/* ===== SECTION ===== */
+.discussion-section {
+  width: 100%;
+  margin-top: -80px;
+  background: #ffffff;
+  padding: 80px 20px;
+}
+
+/* ===== CONTAINER ===== */
+.discussion-container {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+  color: #555;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* ===== MAIN CTA ===== */
+.discussion-title {
+  display: inline-block;
+  font-size: 22px;
+  font-weight: 500;
+  color: #555;
+  text-decoration: underline;
+  margin-bottom: 20px;
+}
+
+/* ===== SUB TEXT ===== */
+.discussion-subtext {
+  margin-bottom: 20px;
+}
+
+/* ===== CONTACT LINE ===== */
+.discussion-contact {
+  margin-bottom: 30px;
+}
+
+.discussion-contact a {
+  color: #555;
+  text-decoration: underline;
+}
+
+/* ===== B2B ===== */
+.discussion-b2b {
+  margin-bottom: 30px;
+}
+
+.discussion-b2b p {
+  margin: 4px 0;
+}
+
+.discussion-b2b a {
+  color: #555;
+  text-decoration: underline;
+}
+
+/* ===== ADDRESS ===== */
+.discussion-address {
+  margin-bottom: 30px;
+}
+
+.discussion-address-title {
+  font-weight: 500;
+  text-decoration: underline;
+  margin-bottom: 6px;
+}
+
+/* ===== SOCIAL ICONS ===== */
+.discussion-socials {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+}
+
+.discussion-socials .icon {
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  color: #fff;
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+/* Icon colors */
+.instagram { background: #e1306c; }
+.facebook  { background: #3b5998; }
+.linkedin  { background: #0077b5; }
+.youtube   { background: #ff0000; }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 640px) {
+  .discussion-title {
+    font-size: 18px;
+  }
+
+  .discussion-container {
+    font-size: 14px;
+  }
+}
+/* ===== SECTION ===== */
+.faq-section {
+  width: 100%;
+  background: #ffffff;
+}
+
+/* ===== BLACK HEADER ===== */
+.faq-header {
+  background: #000;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.faq-header h2 {
+  color: #ffffff;
+  font-size: 30px;
+  font-weight: 400;
+  margin: 0;
+}
+
+/* ===== CONTENT ===== */
+.faq-container {
+  max-width: 1000px;
+  margin: 50px auto 80px;
+  padding: 0 20px;
+  color: #555;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* ===== ITEM ===== */
+.faq-item {
+  margin-bottom: 24px;
+}
+
+/* ===== QUESTION ===== */
+.faq-question {
+  font-size: 18px;
+  font-weight: 500;
+  color: #333;
+  margin: 0 0 10px;
+}
+
+/* ===== ANSWER ===== */
+.faq-answer {
+  margin: 0;
+}
+
+/* ===== DIVIDER ===== */
+.faq-divider {
+  border: none;
+  border-top: 1px solid #888;
+  margin: 30px 0;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .faq-header h2 {
+    font-size: 24px;
+  }
+
+  .faq-question {
+    font-size: 16px;
+  }
+}
+/* ===== FAQ EXTRA SECTION ===== */
+.faq-extra-section {
+  width: 100%;
+  margin-top: -30px;
+  background: #ffffff;
+}
+
+/* ===== CONTAINER ===== */
+.faq-extra-container {
+  max-width: 1000px;
+  margin: 0 auto 80px;
+  padding: 0 20px;
+  color: #555;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* ===== ITEM ===== */
+.faq-extra-item {
+  margin-bottom: 24px;
+}
+
+/* ===== QUESTION ===== */
+.faq-extra-question {
+  font-size: 18px;
+  font-weight: 500;
+  color: #333;
+  margin: 0 0 10px;
+}
+
+/* ===== ANSWER ===== */
+.faq-extra-answer {
+  margin: 0;
+}
+
+/* ===== DIVIDER ===== */
+.faq-extra-divider {
+  border: none;
+  border-top: 1px solid #888;
+  margin: 30px 0;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .faq-extra-question {
+    font-size: 16px;
+  }
+}
+/* ===== FAQ MORE SECTION ===== */
+.faq-more-section {
+  width: 100%;
+  margin-top: -30px;
+  background: #ffffff;
+}
+
+/* ===== CONTAINER ===== */
+.faq-more-container {
+  max-width: 1000px;
+  margin: 0 auto 80px;
+  padding: 0 20px;
+  color: #555;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* ===== ITEM ===== */
+.faq-more-item {
+  margin-bottom: 24px;
+}
+
+/* ===== QUESTION ===== */
+.faq-more-question {
+  font-size: 18px;
+  font-weight: 500;
+  color: #333;
+  margin: 0 0 10px;
+}
+
+/* ===== ANSWER ===== */
+.faq-more-answer {
+  margin: 0;
+}
+
+/* ===== DIVIDER ===== */
+.faq-more-divider {
+  border: none;
+  border-top: 1px solid #888;
+  margin: 30px 0;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .faq-more-question {
+    font-size: 16px;
+  }
+}
+/* ===== FAQ LAST SECTION ===== */
+.faq-last-section {
+  width: 100%;
+  margin-top: -30px;
+  background: #ffffff;
+}
+
+/* ===== CONTAINER ===== */
+.faq-last-container {
+  max-width: 1000px;
+  margin: 0 auto 100px;
+  padding: 0 20px;
+  color: #555;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* ===== ITEM ===== */
+.faq-last-item {
+  margin-bottom: 24px;
+}
+
+/* ===== QUESTION ===== */
+.faq-last-question {
+  font-size: 18px;
+  font-weight: 500;
+  color: #333;
+  margin: 0 0 10px;
+}
+
+/* ===== ANSWER ===== */
+.faq-last-answer {
+  margin: 0;
+}
+
+/* ===== DIVIDER ===== */
+.faq-last-divider {
+  border: none;
+  border-top: 1px solid #888;
+  margin: 30px 0;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .faq-last-question {
+    font-size: 16px;
+  }
+}
+/* ===== FAQ SUPPORT SECTION ===== */
+.faq-support-section {
+  width: 100%;
+  margin-top: -30px;
+  background: #ffffff;
+}
+
+/* ===== CONTAINER ===== */
+.faq-support-container {
+  max-width: 1000px;
+  margin: 0 auto 120px;
+  padding: 0 20px;
+  color: #555;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* ===== ITEM ===== */
+.faq-support-item {
+  margin-bottom: 24px;
+}
+
+/* ===== QUESTION ===== */
+.faq-support-question {
+  font-size: 18px;
+  font-weight: 500;
+  color: #333;
+  margin: 0 0 10px;
+}
+
+/* ===== ANSWER ===== */
+.faq-support-answer {
+  margin: 0;
+}
+
+/* ===== DIVIDER ===== */
+.faq-support-divider {
+  border: none;
+  border-top: 1px solid #888;
+  margin: 30px 0;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .faq-support-question {
+    font-size: 16px;
+  }
+}
+/* ===== BHK CARD IMAGE HOVER EFFECT ===== */
+.bhk-card {
+  position: relative;
+  overflow: hidden; /* ensures zoom stays inside card */
+}
+
+/* Smooth transition */
+.bhk-card img {
+  transition: transform 0.6s ease, filter 0.4s ease;
+}
+
+/* Hover effect */
+.bhk-card:hover img {
+  transform: scale(1.08);
+  filter: brightness(1.05);
+}
+.bhk-price-list {
+  padding-left: 18px;
+  margin-bottom: 24px;
+}
+
+.bhk-price-list > li {
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.bhk-model-list {
+  padding-left: 18px;
+  margin-top: 10px;
+}
+
+.bhk-model-list li {
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+/* UNDERLINE MODEL NAMES */
+.model-name {
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+
+
