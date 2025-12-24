@@ -12,7 +12,7 @@ import alpinevilla from "../../assets/Alpinevilla.jpg"
 import barnHouse from "../../assets/BarnHouse.jpg"
 import cabana from "../../assets/Cabana.jpg"
 import cabanaB from "../../assets/Cabana-B.jpg"
-import concept from "../../assets/Concept.jpg"
+import concept from "../../assets/concept.jpg"
 import modAlpine from "../../assets/ModAlpine.jpg"
 import saltBox from "../../assets/SaltBox.jpg"
 //2bhk images are reusing 1bhk images for now
